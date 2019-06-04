@@ -14,3 +14,10 @@ list(filter(lambda i:i%2 ,range(10)))
 
 2. `map(function, iterable, ...)`
   * returns an iterator that applies function to every item of iterable, yielding the results
+
+3. `sorted(iterable, *, key = None, reverse = False)`
+ * `list.sort()` mutates the list in-place & returns None
+ * `sorted(list)` sorts the iterable list,tuple,set,str and return a sorted LIST 
+ * sort in reverse order `sorted(["b","y","c"], reverse = True)` returns `['y', 'c', 'b']`
+ * even though you sorted a set the returned value will be a list
+` sorted('I like to sort') #[' ', ' ', ' ', 'I', 'e', 'i', 'k', 'l', 'o', 'o', 'r', 's', 't', 't']`
