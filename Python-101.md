@@ -64,7 +64,8 @@ Where the **id()** returns the "identity" of an object in CPython implementation
 Imutable objects = numbers -int,float; tuples(); string" "  
 `TypeError: 'tuple'/'string' object does not support item assignment`  
   
-Mutable objects = set{[]}; list[]; dict{}
+Mutable objects = set{a,v,b}; list[1,2,4]; dict{1:'a',2:'b'}    
+Imutable objects = str("dasd"), tuple(1,"a",4)  
 
 Mutable objects reference to the same location on heap (keep his id if you alter the object state-add,append), and Imutables  objects will be created each time , when we alter the object state.
 
