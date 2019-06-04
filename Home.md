@@ -19,5 +19,7 @@ list(filter(lambda i:i%2 ,range(10)))
  * `list.sort()` mutates the list in-place & returns None
  * `sorted(list)` sorts the iterable list,tuple,set,str and return a sorted LIST 
  * sort in reverse order `sorted(["b","y","c"], reverse = True)` returns `['y', 'c', 'b']`
- * even though you sorted a set the returned value will be a list
-` sorted('I like to sort') #[' ', ' ', ' ', 'I', 'e', 'i', 'k', 'l', 'o', 'o', 'r', 's', 't', 't']`
+ * even though you sorted a set the returned value will be a list  
+`sorted('I like to sort')` will return [' ', ' ', ' ', 'I', 'e', 'i', 'k', 'l', 'o', 'o', 'r', 's', 't', 't']`
+ * custom sort, just use **key** keyword argument and pass a function  
+`sorted(["one","three","zero","tw"], key = len)` will return ['tw', 'one', 'zero', 'three']
