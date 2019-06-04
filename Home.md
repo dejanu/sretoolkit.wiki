@@ -22,4 +22,15 @@ list(filter(lambda i:i%2 ,range(10)))
  * even though you sorted a set the returned value will be a list  
 `sorted('I like to sort')` will return [' ', ' ', ' ', 'I', 'e', 'i', 'k', 'l', 'o', 'o', 'r', 's', 't', 't']`
  * custom sort, just use **key** keyword argument and pass a function  
-`sorted(["one","three","zero","tw"], key = len)` will return ['tw', 'one', 'zero', 'three']
+`sorted(["one","three","zero","tw"], key = len)` will return ['tw', 'one', 'zero', 'three']    
+ * In Python2 we had **cmp** `sorted(iterable, cmp=None, key=None, reverse=False)` for custom functions instead of key functions , implement your own sorting based on key functions:
+```
+ Sort a list of integers based on 
+# their remainder on dividing from 7 
+  
+def func(x): 
+    return x % 7
+  
+sorted([15, 3, 11, 7], key = func)
+[7, 15, 3, 11] # remainders are [1,3,5,0] then sort based on reminders  
+```
