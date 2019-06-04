@@ -23,7 +23,7 @@ list(filter(lambda i:i%2 ,range(10)))
 `sorted('I like to sort')` will return [' ', ' ', ' ', 'I', 'e', 'i', 'k', 'l', 'o', 'o', 'r', 's', 't', 't']`
  * custom sort, just use **key** keyword argument and pass a function  
 `sorted(["one","three","zero","tw"], key = len)` will return ['tw', 'one', 'zero', 'three']    
- * In Python2 we had **cmp** `sorted(iterable, cmp=None, key=None, reverse=False)` for custom functions instead of key functions , implement your own sorting based on key functions:
+ * In Python2 we had **cmp** `sorted(iterable, cmp=None, key=None, reverse=False)` for custom **compare **functions (That function should take two arguments to be compared and then return a negative value for less-than, return zero if they are equal, or return a positive value for greater-than)   instead of **key **functions , implement your own sorting based on key functions:
 ```
  Sort a list of integers based on 
 # their remainder on dividing from 7 
