@@ -2,8 +2,8 @@
 
 
 1.  `filter(function, iterable)`
-   * returns an iterator
-   * it creates an iterator with values for whom **function returned  true**
+  * returns an iterator
+  * it creates an iterator with values for whom **function returned  true**
 ```
 # filter (keep) even numbers [0, 2, 4, 6, 8]
 list(filter(lambda i:i%2 == 0,range(10)))
@@ -13,4 +13,4 @@ list(filter(lambda i:i%2 ,range(10)))
 ```
 
 2. `map(function, iterable, ...)`
-   * returns an iterator that applies function to every item of iterable, yielding the results
+  * returns an iterator that applies function to every item of iterable, yielding the results
