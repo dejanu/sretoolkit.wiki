@@ -37,14 +37,4 @@ e.g:
 ## Execute python script and remain in interpreter   
 ` python -i script.py `
 
-## Verify if class has attribute or method:
 
-use `getattr()` to get the attribute, and `callable()` to verify it is a method:
-
-```python
-# verify if class Base has attribute foo
-assert hasattr(Base, 'foo'), "there is no foo method in Base class
-```
-
-**list.sort** mutates the list in-place & returns None   
-**sorted** creates a new list from the old & returns the new one, sorted.
