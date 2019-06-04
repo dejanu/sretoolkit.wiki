@@ -33,4 +33,16 @@ def func(x):
   
 sorted([15, 3, 11, 7], key = func)
 [7, 15, 3, 11] # remainders are [1,3,5,0] then sort based on reminders  
-```
+```  
+
+4. `callable(object)`  
+  * verify if object has `__call__()` attribute 
+  * we can verify if object is a function or method aka verify if class has attribute or method:
+
+5. `getattr(object, name)`  
+  * getattr(x,'foobar') == x.foobar 
+  * when you want to get the attribute, and `callable()` to verify it is a method:
+
+6. `hasattr(object, name)`
+  * verify if class Base has attribute foo `assert hasattr(Base, 'foo'), "there is no foo method in Base class")`
+
