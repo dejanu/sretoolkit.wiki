@@ -1,2 +1,16 @@
 "Most folks prefer `len(s)` to `s.__len__()`, prefer `next(it)` to `it.next()`, but forget to use `vars(s)` rather than `s.__dict__`"
 
+
+1.  `filter(function, iterable)`
+   * returns an iterator
+   * it creates an iterator with values for whom **function returned  true**
+```
+# filter (keep) even numbers [0, 2, 4, 6, 8]
+list(filter(lambda i:i%2 == 0,range(10)))
+
+# it's a trap [1, 3, 5, 7, 9] , because i:i%2 return 1 for odd number and filter evaluates 1 as True
+list(filter(lambda i:i%2 ,range(10)))
+```
+
+2. `map(function, iterable, ...)`
+   * returns an iterator that applies function to every item of iterable, yielding the results
