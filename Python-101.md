@@ -169,5 +169,12 @@ To install a specific package such as SciPy into an existing environment “myen
 * Opening a non existing file will raise IOError exception.   
 * Importing a module that does not exist will raise an ImportError exception
 
+***
+# for ... else
+
+- the construct for--else was devised by Donald Knuth as a replacement for certain GOTO use cases 
+- " it is executed when the loop terminates through exhaustion of the list (with for) or when the condition becomes false (with while), but not when the loop is terminated by a break statement."
+
+
 
 
