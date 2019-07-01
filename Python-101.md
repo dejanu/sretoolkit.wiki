@@ -1,8 +1,23 @@
 # General Info
-* Python is dynamically typed , so there is no difference between variable assignment and declaration. For example `x=3` is valid even if x was not already declared or even if x was previously declare even as a string).
+* Python is dynamically typed , so there is no difference between variable assignment and declaration. For example `x=3` is valid even if x was not already declared or even if x was previously declare even as a string).   
 
 **Statically typed** =  variable must be declared as a specific type before a value can be assigned to it (variable type checked before run-time)  
  **Dynamically type** = Types checked on the fly, during execution
+
+
+* Python is strongly (will not allow implicit conversions) 
+
+**strongly typed** = For 7 + '7' will return TypeError: unsupported operand type(s) for +: 'int' and 'str'
+**weak typed** = Weak types automatically try to convert from one type to another, depending on context see JS":
+```javascript
+var x = 6
+
+var y = '4'
+
+alert(x+y)
+
+This produces “64”.
+```
 
 * Python is implemented in C as a classic stack-based byte code interpreter or “virtual machine” along with a collection of primitive types also implemented in C
 * Python is a interpreted language, more exactly when we run a python file .py, the following sequence occurs:
