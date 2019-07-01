@@ -180,6 +180,13 @@ Every object has [datamodel](https://docs.python.org/3/reference/datamodel.html)
 
 ## Protocols
 
+
+### Iterator
+
+1. Implements `__next__()` and `__iter__()` methods
+2. Iterators are objects that allow you to traverse/process through all the elements of a CONTAINER, regardless of its specific implementation
+3. If you can run a for-in over an object, this means that the object is an iterator
+
 ### Generator
  
 [generator_jeffknupp](https://jeffknupp.com/blog/2013/04/07/improve-your-python-yield-and-generators-explained/?fbclid=IwAR3m3SZ0L0I143QlLDD3M1PdjZGHlE6_Bzv56pAbr-7MJom4MgJEqIsepJA)  
