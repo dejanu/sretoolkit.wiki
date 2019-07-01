@@ -183,7 +183,7 @@ Every object has [datamodel](https://docs.python.org/3/reference/datamodel.html)
 
 ### Iterator
 
-1. Implements `__next__()` and `__iter__()` methods
+1. Implements `__next__()` and `__iter__()` methods, where `__next__()` methods purpose is to fetch new values from the iterator and knowing about the current state of the of the iterable
 2. Iterators are objects that allow you to traverse/process through all the elements of a CONTAINER, regardless of its specific implementation
 3. If you can run a for-in over an object, this means that the object is an iterator
 
