@@ -187,7 +187,7 @@ Every object has [datamodel](https://docs.python.org/3/reference/datamodel.html)
 2. Iterators are objects that allow you to traverse/process through all the elements of a CONTAINER, regardless of its specific implementation
 3. If you can run a for-in over an object, this means that the object is an iterator
 
-### Generator
+### Generator (resumable function)
  
 [generator_jeffknupp](https://jeffknupp.com/blog/2013/04/07/improve-your-python-yield-and-generators-explained/?fbclid=IwAR3m3SZ0L0I143QlLDD3M1PdjZGHlE6_Bzv56pAbr-7MJom4MgJEqIsepJA)  
 
@@ -195,7 +195,7 @@ Every object has [datamodel](https://docs.python.org/3/reference/datamodel.html)
   * return = return a single value and gives/returns control to its caller
   * yield = yields a series of values, and the transfer of control it's _temporary _and _voluntary _ which means that the function will regain the control 
 
-2. Generator (**COROUTINES**) is a function that yields an iterator (which kept track of state between calls)
+2. Generator (**COROUTINES**) is a function that yields an iterator (which keeps track of state between calls)
 
 
 
