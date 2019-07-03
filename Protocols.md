@@ -65,13 +65,7 @@ double(increment,5) #returns 12
 
 
 
-
-# Python Scope:
-
-* Local: within a function  
-* Enclosing Function locals: within local scope of all enclosing functions (e.g nested function)    
-* Global: top level of a module file, or declared in a global in a def  
-* Built-in: e.g open, range, len . You can view the global namespace using `globals()` function   
+ 
 
 
 # Staticmethod vs Classmethod:  
@@ -180,7 +174,30 @@ Every object has [datamodel](https://docs.python.org/3/reference/datamodel.html)
 
 ## Protocols
 
+### Python Scope LEGB and closures:
 
+* Local: within a function  
+* Enclosing Function locals: within local scope of all enclosing functions (e.g nested function)    
+* Global: top level of a module file, or declared in a global in a def  
+* Built-in: e.g open, range, len . You can view the global namespace using `globals()` function 
+
+- _Closure_ is a function object that remembers values in enclosing scope even if they are not present in memory
+- AKA extend the scope of the inner function (e.g bellow extend the scope of _inner_f_
+```
+def outside_f(text):
+    t = text
+    def inner_f():
+      print(t)
+
+    #RETURN CLOSURE
+    return inner_t
+
+#CLOSURE allows to invoke inner_t OUTSIDEs her SCOPE
+if __name__ == '__main__': 
+    myFunction = outerFunction('Hey!') 
+    myFunction()
+```
+ 
 ### Iterator
 
 1. Implements `__next__()` and `__iter__()` methods, where `__next__()` methods purpose is to fetch new values from the iterator and knowing about the current state of the of the iterable
