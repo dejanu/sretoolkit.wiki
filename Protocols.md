@@ -191,13 +191,14 @@ def outer():
 	return inner
 
    
-
-#CLOSURE allows to invoke inner OUTSIDEs her SCOPE
 if __name__ == '__main__':
  
      outer  #<function outer at 0x0315C858>
      outer() #<function outer.<locals>.inner at 0x0224CC00>
      
+     #CLOSURE allows to invoke inner OUTSIDEs her SCOPE
+     outer()()
+     #same as
      a=outer()
      a() #2
 ```
