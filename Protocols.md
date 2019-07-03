@@ -201,6 +201,9 @@ if __name__ == '__main__':
      #same as
      a=outer()
      a() #2
+     
+    print(f"{type(outer)}, {type(outer())}, {type(outer()())}")
+    #<class 'function'>, <class 'function'>, <class 'int'>
 ```
  
 ### Iterator
