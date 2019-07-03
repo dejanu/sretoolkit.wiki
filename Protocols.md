@@ -183,18 +183,23 @@ Every object has [datamodel](https://docs.python.org/3/reference/datamodel.html)
 
 ** **Closure** is a function object that remembers values in enclosing scope even if they are not present in memory, AKA extend the scope of the inner function (e.g bellow extend the scope of _inner_f_
 ```
-def outside_f(text):
-    t = text
-    def inner_f():
-      print(t)
+def outer():
+	x=2
+	def inner():
+		return x
+        # RETURN CLOSURE
+	return inner
 
-    #RETURN CLOSURE
-    return inner_t
+   
 
-#CLOSURE allows to invoke inner_t OUTSIDEs her SCOPE
-if __name__ == '__main__': 
-    myFunction = outerFunction('Hey!') 
-    myFunction()
+#CLOSURE allows to invoke inner OUTSIDEs her SCOPE
+if __name__ == '__main__':
+ 
+     outer  #<function outer at 0x0315C858>
+     outer() #<function outer.<locals>.inner at 0x0224CC00>
+     
+     a=outer()
+     a() #2
 ```
  
 ### Iterator
