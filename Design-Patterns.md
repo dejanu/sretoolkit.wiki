@@ -19,7 +19,7 @@
 ## GOTcha
 
 **Python closures are late binding** . 
-- Closure is a function object that remembers values in enclosing scope even if they are not present in memory
+- _Closure_ is a function object that remembers values in enclosing scope even if they are not present in memory
 - AKA extend the scope of the inner function (e.g bellow extend the scope of _inner_f_
 ```
 def outside_f(text):
