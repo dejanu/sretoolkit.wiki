@@ -7,8 +7,8 @@
 
 * Python is strongly (will not allow implicit conversions) 
 
-**strongly typed** = For 7 + '7' will return TypeError: unsupported operand type(s) for +: 'int' and 'str'
-**weak typed** = Weak types automatically try to convert from one type to another, depending on context see JS":
+**Strongly typed** = For 7 + '7' will return TypeError: unsupported operand type(s) for +: 'int' and 'str'
+**Weak typed** = Weak types automatically try to convert from one type to another, depending on context see JS":
 ```javascript
 var x = 6
 
