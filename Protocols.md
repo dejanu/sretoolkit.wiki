@@ -32,8 +32,11 @@ __private_attribute = "private"    `
 ```python
 f #<function __main__.f(x)>
 f.__class__ #<class 'function'>
+
 type(f) # class function 
+
 id(f) #123834435
+f # hex(id(f))
 f.__name__ #f
 
 #when the function is called, under the hood the __call_ method is evaluated/called
