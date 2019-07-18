@@ -3,7 +3,7 @@
 [Data model and protocols](https://docs.python.org/3.4/reference/datamodel.html)
 
 # Functions
-* **dir([object])** = without args returns the _list_ of names in the current local scope and with args returns a list of valid attributes fir that object  
+* **dir([object])** = without args returns the _list_ of names in the current local scope and with args returns a list of valid attributes for that object  
  e.g.:  
 `import struct`  
 `dir()   # show the names in the module namespace   
