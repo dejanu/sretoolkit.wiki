@@ -19,7 +19,7 @@ alert(x+y)
 This produces “64”.
 ```
 
-* Python is implemented in C as a classic stack-based byte code interpreter or “virtual machine” along with a collection of primitive types also implemented in C
+* Python is implemented in C as a classic stack-based byte code interpreter or “virtual machine” along with a collection of primitive types (int/float, bool, string) also implemented in C
 * Python is a interpreted language, more exactly when we run a python file .py, the following sequence occurs:
   * _lexing_ (generates tokens);
   * _parsing_ (generates abstract Syntax Tree Structure); 
