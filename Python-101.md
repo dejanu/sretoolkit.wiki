@@ -50,6 +50,26 @@ def foo():
 >>> f.__code__.co_code
 b'|\x00S\x00'
 ```
+# [] vs list{} {} vs dict()
+
+```python
+import dis
+
+# TypeError: don't know how to disassemble dict obje
+dis.dis(lambda: {})
+  1           0 BUILD_MAP                0
+              2 RETURN_VALUE
+dis.dis(lambda: dict())
+  1           0 LOAD_GLOBAL              0 (dict)
+              2 CALL_FUNCTION            0
+              4 RETURN_VALUE
+
+from timeit import timeit
+ timeit("{}")
+0.041712005671143686
+timeit("dict()")
+0.2183645576857991
+```
 ## Memory Management  
 * Every object is handled by the Python Virtual Machine which manages the memory needed and where it shall be placed in the memory layout.  
 * Python has multiple implementation ( CPython, PyPy, IronPython, Stackless, Jython), but CPython is the original Python implementation. It is the implementation you download from Python.org   
