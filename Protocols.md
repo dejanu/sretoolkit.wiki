@@ -184,7 +184,7 @@ Every object has [datamodel](https://docs.python.org/3/reference/datamodel.html)
 * Global: top level of a module file, or declared in a global in a def  
 * Built-in: e.g open, range, len . You can view the global namespace using `globals()` function 
 
-** **Closure** is a function object that remembers values in enclosing scope even if they are not present in memory, AKA extend the scope of the inner function (e.g bellow extend the scope of _inner_f_
+** **Closure** is a function object (stateful functions in Java)  that remembers values in enclosing scope even if they are not present in memory, AKA extend the scope of the inner function (e.g bellow extend the scope of _inner_f_ 
 ```
 def outer():
 	x=2
