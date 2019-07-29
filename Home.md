@@ -1,5 +1,6 @@
 "Most folks prefer `len(s)` to `s.__len__()`, prefer `next(it)` to `it.next()`, but forget to use `vars(s)` rather than `s.__dict__`"
 
+### Built-in
 
 1.  `filter(function, iterable)`
   * returns an iterator
@@ -45,4 +46,20 @@ sorted([15, 3, 11, 7], key = func)
 
 6. `hasattr(object, name)`
   * verify if class Base has attribute foo `assert hasattr(Base, 'foo'), "there is no foo method in Base class")`
+
+### Fun things
+
+* For loop takes longer OUTSIDE of function
+
+```python
+for i in range (1000):
+    print(i)
+```
+```pyton 
+def run_loop():
+    for i in range(1000):
+        print(i)
+```
+dis it and see that run_loop function uses LOAD_FAST instruction
+
 
