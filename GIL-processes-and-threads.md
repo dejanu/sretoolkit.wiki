@@ -2,9 +2,11 @@
 
 - is a mutex(lock) that allows only one thread to hold control of the Python Interpreter 
 - When a thread is running, it holds the GIL
+- Python is not thread-safe and there is a globally enforced lock when accessing a Python object
    
+* Multi-threading when program is network bound = (threads are used in cases where the execution of a task involves some WAITING)
+*  Multi-processing when program is CPU bound = (processes are used for parallel CPU computation)
 
-***
 
 - Python uses reference counting for memory management, it keeps track of the no of references that point to an object, when this reference reaches 0 the memory occupied by this object is released.  
 
