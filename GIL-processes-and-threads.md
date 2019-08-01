@@ -36,8 +36,16 @@ sys.getrefcount(a) # will return 3
   * Starting a new process is slower that starting a thread  
   * Memory is not shared between processes  
   * Mutexes not necessary (unless threading in the new process)
-
   * One GIL for each process
+
+
+### Multithreading
+
+*Create threads*:
+* Without creating a class
+* By extending Thread class (standard method)
+* Without extending Thread class
+
 
 ### Words to live by:
 
