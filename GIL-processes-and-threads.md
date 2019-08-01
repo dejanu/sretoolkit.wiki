@@ -43,7 +43,7 @@ sys.getrefcount(a) # will return 3
 
 *Create threads*:
 * Without creating a class
-* By extending Thread class (standard method)
+* By extending Thread class (standard method, we can override only run and __init__ methods)
 * Without extending Thread class
 
 
