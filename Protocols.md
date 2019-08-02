@@ -211,9 +211,12 @@ if __name__ == '__main__':
  
 ### Iterator
 
+0. ITERABLE is an object upon which we can iterate (not every iterable is an iterator e.g list), in order to be/return an ITERATOR, the iterable object must implement `__iter__` method which return an iterator.
+For loop statement will call the `__iter__` method upon the object which iterates on .
 1. Implements `__next__()` and `__iter__()` methods, where `__next__()` methods purpose is to fetch new values from the iterator and knowing about the current state of the of the iterable
 2. Iterators are objects that allow you to traverse/process through all the elements of a CONTAINER, regardless of its specific implementation
-3. If you can run a for-in over an object, this means that the object is an iterator
+
+
 
 ### Generator (resumable function)
  
