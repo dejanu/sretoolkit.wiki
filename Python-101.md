@@ -50,7 +50,7 @@ def foo():
 >>> f.__code__.co_code
 b'|\x00S\x00'
 ```
-# [] vs list{} {} vs dict()
+### [] vs list() {} vs dict()
 
 ```python
 import dis
