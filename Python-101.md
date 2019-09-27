@@ -206,10 +206,19 @@ To install a specific package such as SciPy into an existing environment “myen
 * Importing a module that does not exist will raise an ImportError exception
 
 ***
-# for ... else
+# Installation Linux distro
 
-- the construct for--else was devised by Donald Knuth as a replacement for certain GOTO use cases 
-- " it is executed when the loop terminates through exhaustion of the list (with for) or when the condition becomes false (with while), but not when the loop is terminated by a break statement."
+```bash
+wget https://www.python.org/ftp/python/3.7.4/Python-3.7.4.tar.xz
+tar -xvf Python-3.7.4.tar.xz
+cd Python-3.7.4/
+./configure
+make
+# apt-get install zlibc zlib1g zlib1g-dev
+make install
+which python3 
+#/usr/local/bin/python3
+```
 
 
 
