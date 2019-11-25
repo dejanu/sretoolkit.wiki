@@ -61,7 +61,35 @@
     * activate a virtual environment:   `workon VENV_NAME`   
     * delete a virtual environment:   `rmvirtualenv VENV_NAME`   
     * list all the virtual environment previously created:  `lsvirtualenv`
+
+
+6.**Conda**  
+
+Create venv:  
+`>>conda create --name VENV_NAME django`  
+'>>conda create --name VENC_name python=3.x`  
   
+List venvs:  
+`>>conda env list`  
+`>>conda info --envs`  
+
+Remove venv (the venv must be deactivate before removal):  
+`>>conda-env remove -n VENV_NAME`     
+
+Activate/Deactivate venv:  
+`>>activate/deactivate VENV_NAME` 
+
+1) conda create -n <nameoftheapplication> python=3.6  
+2) source activate <nameoftheapplication> Note: For Windows just put activate  
+3) pip install django   
+4) django-admin.py startproject <nameoftheapplication>  
+
+Search an package:  
+`>>conda search scipy`  
+
+To install a specific package such as SciPy into an existing environment “myenv”:  
+
+`>>conda install --name myenv scipy`    
 
 ### Sources  
 [Follow Pipenv](http://docs.python-guide.org/en/latest/dev/virtualenvs/)  
