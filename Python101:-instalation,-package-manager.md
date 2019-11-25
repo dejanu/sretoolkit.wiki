@@ -128,12 +128,12 @@ trusted-host = artifactory.domain.net
 * install module from tarball  
 `pip install relative_path_to_seaborn.tar.gz`  
 or  
-```bash
-cd directory_containing_tar.gz
-tar -xvzf tar_file_name.tar.gz
-pip install .
-python setup.py install
-```
+   ```bash
+      cd directory_containing_tar.gz
+      tar -xvzf tar_file_name.tar.gz
+      pip install .
+      python setup.py install
+    ```
 
 # Exceptions  
 
