@@ -108,92 +108,32 @@ Mutable objects reference to the same location on heap (keep his id if you alter
     
 Basically if you make a copy for imutable type, and change the original imutable the copy will not change, and on the other side if you make a copy for a mutable type, and change the original then the copy will change accordingly with the original.  
  
-# Shebangs  
+# Package managers
 
-#!/usr/bin/env python -> will ensure the interpreter used is the first one on your environment's $PATH   
-#!/usr/bin/python  
-#!/usr/bin/python2.3   
-#!/usr/bin/python2.4   
-#!c:\Python24\python.exe   
-#!c:\Python25\python.exe
+[pip](https://pip.pypa.io/en/stable/user_guide/)
+* Install pip `/usr/bin/easy_install pip`  
+* Configure pip to pull from other mirrors (create `pip.conf` for linux or `pip.ini` for windows):  
+`$HOME/.config/pip/pip.conf` (`/etc/pip.conf`), e.g:  
 
-# Virtual Env  
+```bash
+[global]
 
-Is a  semi-isolated Python environment that allows packages to be installed for use by a particular application, rather than being installed system wide.:  https://docs.python.org/3/tutorial/venv.html   
+timeout = 60
+index-url = https://https://download.zope.org/ppix/releases_pypi_all/simple
 
-* venv is the standard tool for creating virtual environments, and has been part of Python since Python 3.3. Starting with Python 3.4, it defaults to installing pip into all created virtual environments.  
+trusted-host = artifactory.domain.net
+```
 
-* virtualenv is a third party alternative (and predecessor) to venv. It allows virtual environments to be used on versions of Python prior to 3.4, which either don’t provide venv at all, or aren’t able to automatically install pip into created environments.
 
-
-**Windows**  
-
-For Python2 install the module
-`>>pip install virtualenv #Python2`  
-
-For Python3 use the build-in venv module (C:\Python36\Tools\scripts\pyvenv.py)   
-
-1) Create virtual environment:  
-
-`>>python3 -m venv tutorial-env #python3`  
-`>>python3  C:\Python36\Tools\scripts\pyvenv.py tutorial-env #python3` 
-
-`>>virtualenv tutorial-env #if python2 is set as you default`  
- 
-
-Virtual environment actually, it will install pip in order to install desired packages in that directory:  
-`Installing setuptools, pip, wheel...done.`  
-
-2) Activate/workon virtual env:  
-
-`>>cd E:\VirtualEnv_name\Scripts`  
-`>>activate.bat `  
-`(tutorial3) E:\Environments\tutorial3\Scripts>`  
-`>>deactivate.bat`
-
-4) Install virtualenvwrapper:  
-
-`>>pip install virtualenvwrapper`
-
-4.1) Add virtualenvwrapper to your .bash_profile:  
-
-`>>export WORKON_HOME=$HOME/.virtualenvs`  
-Where  virtualenvs in a directory called .virtualenvs in my home directory  
-`>>source /Library/Frameworks/Python.framework/Versions/2.7/bin/virtualenvwrapper.sh`   
-`>>source ~/.bash_profile`
-
-More on venvs: http://jonathanchu.is/posts/virtualenv-and-pip-basics/
-lsvirtualenv -b
-activate/workon virtual env
-
-### Conda  
-
-Create venv:  
-`>>conda create --name VENV_NAME django`  
-'>>conda create --name VENC_name python=3.x`  
-  
-List venvs:  
-`>>conda env list`  
-`>>conda info --envs`  
-
-Remove venv (the venv must be deactivate before removal):  
-`>>conda-env remove -n VENV_NAME`     
-
-Activate/Deactivate venv:  
-`>>activate/deactivate VENV_NAME` 
-
-1) conda create -n <nameoftheapplication> python=3.6  
-2) source activate <nameoftheapplication> Note: For Windows just put activate  
-3) pip install django   
-4) django-admin.py startproject <nameoftheapplication>  
-
-Search an package:  
-`>>conda search scipy`  
-
-To install a specific package such as SciPy into an existing environment “myenv”:  
-
-`>>conda install --name myenv scipy`   
-
+* install module from tarball  
+`pip install relative_path_to_seaborn.tar.gz`  
+or  
+```bash
+cd directory_containing_tar.gz
+tar -xvzf tar_file_name.tar.gz
+pip install .
+python setup.py install
+```
 
 # Exceptions  
 
@@ -206,7 +146,7 @@ To install a specific package such as SciPy into an existing environment “myen
 * Importing a module that does not exist will raise an ImportError exception
 
 ***
-# Installation Linux distro
+# Installation for Linux distribution
 
 ```bash
 wget https://www.python.org/ftp/python/3.7.4/Python-3.7.4.tar.xz
