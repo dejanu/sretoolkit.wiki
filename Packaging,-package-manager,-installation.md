@@ -44,6 +44,22 @@ or
 
 
 
+ 
+* The package manager pip or easy_install are located `C:\PythonX.x\Scripts` or `/usr/local/lib/python2.7/dist-packages`
+
+* Easy Install is a python module (``easy_install``) bundled with ``setuptools`` that lets you automatically download, build, install, and manage Python packages.  
+
+ ### pip installation
+* https://pip.pypa.io/en/stable/installing/
+* In order to install python packages you need pip package manager which install packages from Python Package Index (PyPI). If pip is not available, run following:  
+
+* MAC: `sudo easy_install pip`  
+* Debian\Ubuntu: `apt install python-pip` or `apt-get install python3-pip`  
+* CenOS\RHEL: `yum install epel-release` then `yum install python-pip`  
+* Fedora: `dnf install python-pip` or `dnf install python3`     
+
+# Modules
+
 Python modules are objects and have several useful attributes, e.g the `__name__`, a module's __name__ depends on how you're using the module:  
   
 
@@ -58,21 +74,7 @@ The packages location:
 * Linux: `/usr/local/lib/pythonX.x/site-packages/`
 
 **Get site-packages directory**: `python -c "import site; print(site.getsitepackages())`  
-**View installed packages**: `pip freeze` or `pip list`  
-
-* The package manager pip or easy_install are located `C:\PythonX.x\Scripts` or `/usr/local/lib/python2.7/dist-packages`
-
-* Easy Install is a python module (``easy_install``) bundled with ``setuptools`` that lets you automatically download, build, install, and manage Python packages.  
-
- ### pip installation
-* https://pip.pypa.io/en/stable/installing/
-* In order to install python packages you need pip package manager which install packages from Python Package Index (PyPI). If pip is not available, run following:  
-
-* MAC: `sudo easy_install pip`  
-* Debian\Ubuntu: `apt install python-pip` or `apt-get install python3-pip`  
-* CenOS\RHEL: `yum install epel-release` then `yum install python-pip`  
-* Fedora: `dnf install python-pip` or `dnf install python3`     
-
+**View installed packages**: `pip freeze` or `pip list` 
 
  When importing a module, python looks in `sys.path` variable which is a list of string that specifies the search path for module; `sys.path` is initialized from env variable PYTHONPATH plus an installation-dependent default.    
 
