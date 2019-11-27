@@ -108,32 +108,6 @@ Mutable objects reference to the same location on heap (keep his id if you alter
     
 Basically if you make a copy for imutable type, and change the original imutable the copy will not change, and on the other side if you make a copy for a mutable type, and change the original then the copy will change accordingly with the original.  
  
-# Package managers
-
-[pip](https://pip.pypa.io/en/stable/user_guide/)
-* Install pip `/usr/bin/easy_install pip`  
-* Configure pip to pull from other mirrors (create `pip.conf` for linux or `pip.ini` for windows):  
-`$HOME/.config/pip/pip.conf` (`/etc/pip.conf`), e.g:  
-
-```bash
-[global]
-
-timeout = 60
-index-url = https://https://download.zope.org/ppix/releases_pypi_all/simple
-
-trusted-host = artifactory.domain.net
-```
-
-
-* install module from tarball  
-`pip install relative_path_to_seaborn.tar.gz`  
-or  
-   ```bash
-      cd directory_containing_tar.gz
-      tar -xvzf tar_file_name.tar.gz
-      pip install .
-      python setup.py install
-    ```
 
 # Exceptions  
 
@@ -145,20 +119,7 @@ or
 * Opening a non existing file will raise IOError exception.   
 * Importing a module that does not exist will raise an ImportError exception
 
-***
-# Installation for Linux distribution
 
-```bash
-wget https://www.python.org/ftp/python/3.7.4/Python-3.7.4.tar.xz
-tar -xvf Python-3.7.4.tar.xz
-cd Python-3.7.4/
-./configure
-make
-# apt-get install zlibc zlib1g zlib1g-dev
-make install
-which python3 
-#/usr/local/bin/python3
-```
 
 
 
