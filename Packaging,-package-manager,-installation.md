@@ -1,3 +1,49 @@
+***
+# Installation for Linux distribution
+
+```bash
+wget https://www.python.org/ftp/python/3.7.4/Python-3.7.4.tar.xz
+tar -xvf Python-3.7.4.tar.xz
+cd Python-3.7.4/
+./configure
+make
+# apt-get install zlibc zlib1g zlib1g-dev
+make install
+which python3 
+#/usr/local/bin/python3
+```
+
+
+
+# Package managers
+
+[pip](https://pip.pypa.io/en/stable/user_guide/)
+* Install pip `/usr/bin/easy_install pip`  
+* Configure pip to pull from other mirrors (create `pip.conf` for linux or `pip.ini` for windows):  
+`$HOME/.config/pip/pip.conf` (`/etc/pip.conf`), e.g:  
+
+```bash
+[global]
+
+timeout = 60
+index-url = https://https://download.zope.org/ppix/releases_pypi_all/simple
+
+trusted-host = artifactory.domain.net
+```
+
+
+* install module from tarball  
+`pip install relative_path_to_seaborn.tar.gz`  
+or  
+   ```bash
+      cd directory_containing_tar.gz
+      tar -xvzf tar_file_name.tar.gz
+      pip install .
+      python setup.py install
+    ```
+
+
+
 Python modules are objects and have several useful attributes, e.g the `__name__`, a module's __name__ depends on how you're using the module:  
   
 
