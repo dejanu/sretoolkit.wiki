@@ -104,7 +104,7 @@ Where the **id()** returns the "identity" of an object in CPython implementation
     !!Set created with 'set' is mutable while the one created with 'frozenset' is immutable.    
 
 
-Mutable objects reference to the same location on heap (keep his id if you alter the object state-add,append), and Imutables  objects will be created each time , when we alter the object state.
+Mutable objects reference to the same location on heap (keep his id if you alter the object state, add, append), and Immutable  objects will be created each time , when we alter the object state.
 
     
 Basically if you make a copy for imutable type, and change the original imutable the copy will not change, and on the other side if you make a copy for a mutable type, and change the original then the copy will change accordingly with the original.  
