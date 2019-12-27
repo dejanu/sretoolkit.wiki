@@ -84,15 +84,16 @@ You can't add elements to a tuple. Tuples have no append or extend method.
 You can't remove elements from a tuple. Tuples have no remove or pop method.
 You can't find elements in a tuple. Tuples have no index method.
 You can, however, use in to see if an element exists in the tuple.
-
-`s="string"`   
-`id(s)` #45003   
-`x=s`  
-`id(x)` #45003 
-`s+="s"` #create a new string object "strings"  
-`id(s)` #45555  
-`x==s` #FALSE
-
+```python
+s="string"   
+id(s) #45003   
+x=s  
+id(x) #45003 
+s+="s"
+ #create a new string object "strings"  
+id(s) #45555  
+x==s #FALSE
+```
 * **Mutable** = Mutable objects can change their value but keep their id().   
 Where the **id()** returns the "identity" of an object in CPython implementation detail: This is the **address of the object in memory**.  
    
