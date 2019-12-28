@@ -78,12 +78,15 @@ CPython compiles your python code into bytecode (transparently) and interprets t
 
 ## Data types  
 
-* **Imutable** = An object with a fixed value. Immutable objects include **_numbers_**, **_strings_** and **_tuples_**. Such an object cannot be altered. A new object has to be created if a different value has to be stored. They play an important role in places where a constant hash value is needed, for example as a key in a dictionary.  
+* **Imutable** = An object with a fixed value. Immutable objects include **_numbers_**, **_strings_** and **_tuples_**.   
+  
+Such an object cannot be altered. A new object has to be created if a different value has to be stored. They play an important role in places where a constant hash value is needed, for example as a key in a dictionary.  
 
-You can't add elements to a tuple. Tuples have no append or extend method.
-You can't remove elements from a tuple. Tuples have no remove or pop method.
-You can't find elements in a tuple. Tuples have no index method.
-You can, however, use in to see if an element exists in the tuple.
+You can't add elements to a tuple. Tuples have no append or extend method.  
+You can't remove elements from a tuple. Tuples have no remove or pop method.   
+You can't find elements in a tuple. Tuples have no index method.   
+You can, however, use in to see if an element exists in the tuple.  
+
 ```python
 s="string"   
 id(s) #45003   
@@ -97,18 +100,27 @@ x==s #FALSE
 * **Mutable** = Mutable objects can change their value but keep their id().   
 Where the **id()** returns the "identity" of an object in CPython implementation detail: This is the **address of the object in memory**.  
    
-   *Imutable objects = numbers -int,float; tuples(); string" "   
+   *Imutable objects = numbers -int, float; tuples(); string" "   
    `TypeError: 'tuple'/'string' object does not support item assignment`  
   
    *Mutable objects = set{a,v,b}; list[1,2,4]; dict{1:'a',2:'b'}      
-    !!Set created with 'set' is mutable while the one created with 'frozenset' is immutable.    
+   !!Set created with 'set' is mutable while the one created with `frozen-set` is immutable.    
 
+## Accessor and mutator .   
 
-Mutable objects reference to the same location on heap (keep his id if you alter the object state, add, append), and Immutable  objects will be created each time , when we alter the object state.
-
-    
-Basically if you make a copy for imutable type, and change the original imutable the copy will not change, and on the other side if you make a copy for a mutable type, and change the original then the copy will change accordingly with the original.  
+* A method defined within a class can be either a mutator(function that modifies the value of an internal data variable in some way) or an accessor (function that returns a copy/computed value of an internal variable )
+* Example of mutator method are `extend()` or `append()` for list objects: 
  
+Append mutates the list in place and Returns `None`
+```python
+
+a = [1]
+a = a.append(23)
+type(a) # NoneType
+```
+
+* Assignment statements in Python do not copy objects, they create bindings between a target and an object
+
 
 # Exceptions  
 
