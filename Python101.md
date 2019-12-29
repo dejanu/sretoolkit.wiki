@@ -108,10 +108,10 @@ Where the **id()** returns the "identity" of an object in CPython implementation
 
 ## Accessor and mutator .   
 
-* A method defined within a class can be either a mutator(function that modifies the value of an internal data variable in some way) or an accessor (function that returns a copy/computed value of an internal variable )
+* A method defined within a class can be either a **mutator** (function that modifies the value of an internal data variable in some way) or an **accessor** (function that returns a copy/computed value of an internal variable )
 * Example of mutator method are `extend()` or `append()` for list objects: 
  
-Append mutates the list in place and Returns `None`
+`append` mutates the list in place and Returns `None`
 ```python
 
 a = [1]
