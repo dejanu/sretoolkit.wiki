@@ -117,7 +117,9 @@ Where the **id()** returns the "identity" of an object in CPython implementation
 a = [1]
 a = a.append(23)
 type(a) # NoneType
-```
+``` 
+Most mutator methods will return None for python built-ins. Some exceptions are things like `pop` which return the item popped . 
+
 
 * Assignment statements in Python do not copy objects, they create bindings between a target and an object
 
