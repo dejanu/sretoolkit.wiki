@@ -86,9 +86,9 @@ CPython compiles your python code into bytecode (transparently) and interprets t
 * Lists are ordered sequences of values.
 * Tuples are ordered, immutable sequences of values.
 * Sets are unordered bags of values.
-* Dictionaries are unordered bags of key-value pairs.  
+* Dictionaries are unordered bags of key-value pairs.   
 
-     * **Imutable** = An object with a fixed value. Immutable objects include **_numbers_**, **_strings_** and **_tuples_**.   
+**Imutable** = An object with a fixed value. Immutable objects include **_numbers_**, **_strings_** and **_tuples_**.   
   
 Such an object cannot be altered. A new object has to be created if a different value has to be stored. They play an important role in places where a constant hash value is needed, for example as a key in a dictionary.  
 
@@ -106,8 +106,9 @@ s+="s"
  #create a new string object "strings"  
 id(s) #45555  
 x==s #FALSE
-```
-    * **Mutable** = Mutable objects can change their value but keep their id().   
+``` . 
+
+**Mutable** = Mutable objects can change their value but keep their id().   
 Where the **id()** returns the "identity" of an object in CPython implementation detail: This is the **address of the object in memory**.  
    
    *Imutable objects = numbers -int, float; tuples(); string" "   
