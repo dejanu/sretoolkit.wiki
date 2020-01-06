@@ -106,7 +106,7 @@ s+="s"
  #create a new string object "strings"  
 id(s) #45555  
 x==s #FALSE
-``` . 
+``` 
 
 **Mutable** = Mutable objects can change their value but keep their id().   
 Where the **id()** returns the "identity" of an object in CPython implementation detail: This is the **address of the object in memory**.  
