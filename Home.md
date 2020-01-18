@@ -1,15 +1,18 @@
 "Most folks prefer `len(s)` to `s.__len__()`, prefer `next(it)` to `it.next()`, but forget to use `vars(s)` rather than `s.__dict__`"
 
-### Built-in
+### [Build-in functions](https://docs.python.org/3/library/functions.html)
+
 
 1.  `filter(function, iterable)`
-  * returns an iterator
-  * it creates an iterator with values for whom **function returned  true**
+  * applies the function received as first argument over an iterable and returns an iterator
+  * it creates an iterator with values for whom **function returned  true** . 
+Example:  
+
 ```
-# filter (keep) even numbers [0, 2, 4, 6, 8]
+# filter (to keep) even numbers [0, 2, 4, 6, 8]
 list(filter(lambda i:i%2 == 0,range(10)))
 
-# it's a trap [1, 3, 5, 7, 9] , because i:i%2 return 1 for odd number and filter evaluates 1 as True
+# it's a trap [1, 3, 5, 7, 9] , because i:i%2 returns 1 for odd number and filter evaluates 1 as True
 list(filter(lambda i:i%2 ,range(10)))
 ```
 
@@ -18,7 +21,7 @@ list(filter(lambda i:i%2 ,range(10)))
 
 3. `sorted(iterable, *, key = None, reverse = False)`
  * `list.sort()` mutates the list in-place & returns None (ONLY FOR LISTS)
- * `sorted(list)` sorts the iterable list,tuple,set,str and return a sorted LIST (FOR ITERABLE AND RETURNS LIST)
+ * `sorted(list)` sorts the **iterable list,tuple,set,str** and return a sorted LIST (FOR ITERABLE AND RETURNS LIST)
  * sort in reverse order `sorted(["b","y","c"], reverse = True)` returns `['y', 'c', 'b']`
  * even though you sorted a set the returned value will be a list  
 `sorted('I like to sort')` will return [' ', ' ', ' ', 'I', 'e', 'i', 'k', 'l', 'o', 'o', 'r', 's', 't', 't']`
