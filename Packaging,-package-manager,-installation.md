@@ -80,7 +80,7 @@ The packages location:
 
 
 PYTHONPATH is an environment variable, much like PATH, and it is used by the Python interpreter to find out where to look for modules to import (it can be modified according to the module location:    
-UNIX: `export PYTHONPATH=$PYTHONPATH:/Path/to_pymodules` or     `export PYTHONPATH=$PYTHONPATH:"pwd"` 
+UNIX: `export PYTHONPATH=$PYTHONPATH:/Path/to_pymodules` or `export PYTHONPATH=$PYTHONPATH:"pwd"` 
 
 WINDOWS:`set PYTHONPATH=%PYTHONPATH%;C:\My_python_lib`      
 
@@ -92,3 +92,8 @@ WINDOWS:`set PYTHONPATH=%PYTHONPATH%;C:\My_python_lib`
 
 
 https://packaging.python.org/tutorials/installing-packages/ 
+
+**Calling `python -m module_name` vs. `python path/to/file`
+
+`python -m pip`(shortcut for calling a module which invokes `pip`'s `__main__.py`) so it equivalent `python path/to/my/python/lib/site/-packages/pip/__main__.py`
+
