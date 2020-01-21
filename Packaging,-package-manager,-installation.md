@@ -93,7 +93,7 @@ WINDOWS:`set PYTHONPATH=%PYTHONPATH%;C:\My_python_lib`
 
 https://packaging.python.org/tutorials/installing-packages/ 
 
-**Calling `python -m module_name` vs. `python path/to/file`
+**Calling `python -m module_name` vs. `python path/to/file`**
 
 `python -m pip`(shortcut for calling a module which invokes `pip`'s `__main__.py`) so it equivalent `python path/to/my/python/lib/site/-packages/pip/__main__.py`
 
