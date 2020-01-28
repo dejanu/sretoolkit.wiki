@@ -17,11 +17,12 @@ Like most languages, Python has the concept of private elements
 · Private class methods, which can't be called from outside their class  
 · Private attributes, which can't be accessed from outside their class
 
-`class counter(object):    
-##class atribute == static variable    
-count = 0    
-##private attribute    
-__private_attribute = "private"    `
+```python
+class counter(object):    
+   ##class atribute == static variable    
+   count = 0    
+   ##private attribute    
+   __private_attribute = "private"    ```
     
 `print(counter()._counter__private_attribute)`
 
