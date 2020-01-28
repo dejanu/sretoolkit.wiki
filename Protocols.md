@@ -155,19 +155,19 @@ And the same rule applies to any other method. ("all methods in Python are effec
 ***  
 **super(clasa_locala,self).metoda_importata()**
 
-`class BaseClass(object):   `     
-    `def __init__(self,name="Base Class ID"):    `    
-         `       self.name = name    `      
-         `       self.hard_code = "HardCoded atr"     `     
+```python
+class BaseClass(object):        
+     def __init__(self,name="Base Class ID"):        
+                self.name = name          
+                self.hard_code = "HardCoded atr"          
 
-`class ChildClass(BaseClass):    `      
-     `    def __init__(self,surname="Child Class ID"):     `      
-        `       self.surname = surname    `        
-        `       ##the name attr from parent class is not available     `         
-        `        super(ChildClass,self).__init__()`
+class ChildClass(BaseClass):    `      
+         def __init__(self,surname="Child Class ID"):           
+               self.surname = surname            
+               ##the name attr from parent class is not available     `         
+                super(ChildClass,self).__init__()
+```
         
-
-
 
 
 ***  
