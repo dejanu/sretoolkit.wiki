@@ -215,7 +215,8 @@ if __name__ == '__main__':
  
 ### Iterator
 
-0. ITERABLE is an object upon which we can iterate (not every iterable is an iterator e.g list), in order to be/return an ITERATOR, the iterable object must implement `__iter__` method which return an iterator.
+ITERABLE is an object upon which we can iterate (not every iterable is an iterator e.g list), in order to be/return an ITERATOR, the iterable object must implement `__iter__` method which return an iterator.  
+
 ```python
 #FOR LOOP implementation
 class SomeIterator: pass
@@ -227,7 +228,8 @@ while True:
 		x=next(x)
 	except StopIteration
 ```
-For loop statement will call the `__iter__` method upon the object which iterates on .
+For loop statement will call the `__iter__` method upon the object which iterates on .  
+
 1. Implements `__next__()` and `__iter__()` methods, where `__next__()` methods purpose is to fetch new values from the iterator and knowing about the current state of the of the iterable
 2. Iterators are objects that allow you to traverse/process through all the elements of a CONTAINER, regardless of its specific implementation
 
@@ -243,6 +245,26 @@ For loop statement will call the `__iter__` method upon the object which iterate
   * yield = yields a series of values, and the transfer of control it's _temporary _and _voluntary _ which means that the function will regain the control 
 
 2. Generator (**COROUTINES**) is a function that yields an iterator (which keeps track of state between calls)
+  *  A generator is called like a function and the returned value is an iterator object.
+
+```python
+
+def city_generator():
+    yield("Konstanz")
+    yield("Zurich")
+    yield("Schaffhausen")
+    yield("Stuttgart")
+
+print x.next() #Konstanz
+print x.next() #Zurich
+print x.next() #Schaffhausen
+print x.next() #Stuttgart
+print x.next()
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+StopIteration
+```
+
 
 
 
