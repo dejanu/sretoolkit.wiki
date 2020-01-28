@@ -22,10 +22,10 @@ class counter(object):
    ##class atribute == static variable    
    count = 0    
    ##private attribute    
-   __private_attribute = "private"    ```
+   __private_attribute = "private"   
     
-`print(counter()._counter__private_attribute)`
-
+print(counter()._counter__private_attribute)
+```
 ##  Functions first-class objects    
 
   * Object collection of data ( a type, unique id, data-content, methods)
