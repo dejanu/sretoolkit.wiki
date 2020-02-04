@@ -97,3 +97,13 @@ https://packaging.python.org/tutorials/installing-packages/
 
 `python -m pip`(shortcut for calling a module which invokes `pip`'s `__main__.py`) so it equivalent `python path/to/my/python/lib/site/-packages/pip/__main__.py`
 
+
+# Python Interpreter
+
+* Execute python command in shell and writing multiple instructions on one line:  
+`$ python -c 'import os; print(os.getcwd())'`   
+
+* Execute python script and remain in interpreter   
+` python -i script.py `
+
+
