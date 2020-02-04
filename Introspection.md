@@ -43,11 +43,8 @@ import os
 print(os.__file__)
 ```
   
+## Shallow/Deep Copy 
 
-## Execute python command in shell and writing multiple instructions on one line:  
-`$ python -c 'import os; print(os.getcwd())'`   
-
-## Execute python script and remain in interpreter   
-` python -i script.py `
+* Assignment statements in Python do not copy objects, they create bindings between a target and an object, for immutable objects, that usually doesn’t make a difference
 
 
