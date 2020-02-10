@@ -7,6 +7,7 @@
     * standard module for creating virtual environments, and has been part of Python since Python 3.3. Starting with Python 3.4, it defaults to installing pip into all created virtual environments.
     * create virtual env: `python3 -m venv VENV_ENV_NAME`
     * activate virtual env: windows `VENV_ENV_NAME\Scripts\activate.bat` or linux `source VENV_ENV_NAME/bin/activate`
+
 2. **pyenv**  
 
 [Pyenv version management repo](https://github.com/pyenv/pyenv) 
@@ -37,7 +38,8 @@
     * tool that allows you to create virtual environments both for Python 2.7 and Python 3.x., it can be use as standalone in place of Pipenv
     * syste-wide installation: `pip install virtualenv` 
     * virtualenv can be configured in `~/.bashrc` via env var `export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2.7`
-    * create virtual env specifying the python interpreter also:  `virtualenv -p /usr/bin/python2.7 VENV_ENV_NAME`  
+    * create virtual env specifying the python interpreter :  `virtualenv -p /usr/bin/python2.7 VENV_ENV_NAME` or `python3 -m virtualenv --python=$(which python) ENV_NAME` 
+    
     * activate virtual env `VENV_ENV_NAME/Scripts/activate.bat` or `source VENV_ENV_NAME/bin/activate` or for somelinux distros it could be in the location of you virtualenvs `~/.virtualenvs/` 
     * for Python2 install the module `pip install virtualenv`
     * for Python3 use the build-in venv module `C:\Python36\Tools\scripts\pyvenv.py`
@@ -62,6 +64,7 @@
     * delete a virtual environment:   `rmvirtualenv VENV_NAME`   
     * list all the virtual environment previously created:  `lsvirtualenv`
 
+**!! note that `venv` does not permit creating virtual environments with other versions of Python (only Python3). For that, install and use the `virtualenv` package.**
 
 6.**Conda**  
 
