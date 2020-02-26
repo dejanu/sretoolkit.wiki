@@ -242,10 +242,10 @@ For loop statement will call the `__iter__` method upon the object which iterate
 
 1. Function (**SUBROUTINE**) sequence of program instructions that performs a specific task (returns a single value).  
   * return = return a single value and gives/returns control to its caller
-  * yield = yields a series of values, and the transfer of control it's _temporary _and _voluntary _ which means that the function will regain the control 
+  * yield = yields a series of values, and the transfer of control it's _temporary _and _voluntary _ which means that the function will regain the control.
 
 2. Generator (**COROUTINES**) is a function that yields an iterator (which keeps track of state between calls)
-  *  A generator is called like a function and the returned value is an iterator object.
+  *  A generator is called like a function and the returned value is an **iterator** object.
 
 ```python
 
@@ -264,6 +264,7 @@ Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 StopIteration
 ```
+  * **Return** sends a specified value back to its caller whereas **Yield** can produce a sequence of values. We should use yield when we want to iterate over a sequence, but don’t want to store the entire sequence in memory.
 
 
 
