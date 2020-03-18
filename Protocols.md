@@ -215,6 +215,11 @@ if __name__ == '__main__':
  
 ### Iterator
 
+# Iterable (string,list) - iterate over as much as you wish.
+# Iterator - iterate over just once (implements `__iter__` and `__next__` methods).
+# Generator - returns an iterator object.
+# yield - returns a generator object . 
+
 ITERABLE is an object upon which we can iterate over multiple times, in order to be/return an ITERATOR (object upon we can iterate over just once), the iterable object must implement `__iter__` method which return an iterator.  
 
 ```python
@@ -248,6 +253,9 @@ For loop statement will call the `__iter__` method upon the object which iterate
   *  A generator is called like a function and the returned value is an **iterator** object.
 
 ```python
+#generator expression <class 'generator'>
+gen_ex = (x*2 for x in range(10))
+
 
 def city_generator():
     """ function wich returns a GENERATOR """
