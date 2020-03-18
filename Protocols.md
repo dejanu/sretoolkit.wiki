@@ -215,7 +215,7 @@ if __name__ == '__main__':
  
 ### Iterator
 
-ITERABLE is an object upon which we can iterate (not every iterable is an iterator e.g list), in order to be/return an ITERATOR, the iterable object must implement `__iter__` method which return an iterator.  
+ITERABLE is an object upon which we can iterate over multiple times, in order to be/return an ITERATOR (object upon we can iterate over just once), the iterable object must implement `__iter__` method which return an iterator.  
 
 ```python
 #FOR LOOP implementation
@@ -250,16 +250,19 @@ For loop statement will call the `__iter__` method upon the object which iterate
 ```python
 
 def city_generator():
+    """ function wich returns a GENERATOR """
     yield("Konstanz")
     yield("Zurich")
     yield("Schaffhausen")
     yield("Stuttgart")
 
-print x.next() #Konstanz
-print x.next() #Zurich
-print x.next() #Schaffhausen
-print x.next() #Stuttgart
-print x.next()
+c = city_generator()
+
+print (c.__next__()) #Konstanz
+print (next(c)) #Zurich
+print (next(c)) #Schaffhausen
+print (next(c)) #Stuttgart
+print (next(c))
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 StopIteration
