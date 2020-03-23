@@ -215,10 +215,10 @@ if __name__ == '__main__':
  
 ### Iterator
 
-# Iterable (string,list) - iterate over as much as you wish.
-# Iterator - iterate over just once (implements `__iter__` and `__next__` methods).
-# Generator - returns an iterator object.
-# yield - returns a generator object . 
+* **Iterable** (string,list) - iterate over as much as you wish.
+* **Iterator** - iterate over just once (implements `__iter__` and `__next__` methods).
+* **Generator** - returns an iterator object.
+* **yield** - returns a generator object . 
 
 ITERABLE is an object upon which we can iterate over multiple times, in order to be/return an ITERATOR (object upon we can iterate over just once), the iterable object must implement `__iter__` method which return an iterator.  
 
@@ -234,7 +234,9 @@ while True:
 	except StopIteration
 ```
 For loop statement will call the `__iter__` method upon the object which iterates on .  
-
+```
+The iterator protocol in Python 2.x consists of two methods: __iter__() called on an iterable object to yield an iterator, and next() called on an iterator object to yield the next item in the sequence. Using a for loop to iterate over an iterable object implicitly calls both of these methods
+```
 1. Implements `__next__()` and `__iter__()` methods, where `__next__()` methods purpose is to fetch new values from the iterator and knowing about the current state of the of the iterable
 2. Iterators are objects that allow you to traverse/process through all the elements of a CONTAINER, regardless of its specific implementation
 
