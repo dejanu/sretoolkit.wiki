@@ -235,7 +235,10 @@ while True:
 ```
 For loop statement will call the `__iter__` method upon the object which iterates on .  
 ```
-The iterator protocol in Python 2.x consists of two methods: __iter__() called on an iterable object to yield an iterator, and next() called on an iterator object to yield the next item in the sequence. Using a for loop to iterate over an iterable object implicitly calls both of these methods
+The iterator protocol in Python 2.x consists of two methods: __iter__() 
+called on an iterable object to yield an iterator, and next() called on an iterator object   
+to yield the next item in the sequence. Using a for loop to iterate over an i . 
+terable object implicitly calls both of these methods
 ```
 1. Implements `__next__()` and `__iter__()` methods, where `__next__()` methods purpose is to fetch new values from the iterator and knowing about the current state of the of the iterable
 2. Iterators are objects that allow you to traverse/process through all the elements of a CONTAINER, regardless of its specific implementation
