@@ -1,6 +1,6 @@
 ## JDK vs JRE vs JVM
 
-Java Development Kit (tool necessary to compile and package Java programs)  
+Java Development Kit (tool necessary to compile and package Java programs) - includes  JRE 
 Java Runtime Environment (runtime in which java bytecode is executed)   
 Java Virtual Machine (abstract machine which provides the run-time environment, searches the **main** entry-point)   
 
