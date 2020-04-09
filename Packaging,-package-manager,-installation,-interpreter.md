@@ -17,6 +17,10 @@ which python3
 
 # Package managers
 
+pip vs easy_install
+https://packaging.python.org/discussions/pip-vs-easy-install/ 
+
+
 [pip](https://pip.pypa.io/en/stable/user_guide/)
 * Install pip `/usr/bin/easy_install pip`  
 * Configure pip to pull from other mirrors (create `pip.conf` for linux or `pip.ini` for windows):  
