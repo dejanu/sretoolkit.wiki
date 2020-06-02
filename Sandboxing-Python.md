@@ -68,9 +68,12 @@
 
 6.**Conda**  
 
+"Having been involved in the python world for so long, we are all aware of pip, easy_install, and virtualenv, but these tools did not meet all of our specific requirements. The main problem is that they are focused around Python, neglecting non-Python library dependencies, such as HDF5, MKL, LLVM, etc., which do not have a setup.py in their source code and also do not install files into Python’s site-packages directory"
+
+
 Create venv:  
 `>>conda create --name VENV_NAME django`  
-'>>conda create --name VENC_name python=3.x`  
+`>>conda create --name VENC_name python=3.x`  
   
 List venvs:  
 `>>conda env list`  
