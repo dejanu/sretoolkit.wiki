@@ -44,7 +44,7 @@ sorted([15, 3, 11, 7], key = func)
   * we can verify if object is a function or method aka verify if class has attribute or method:
 
 5. `getattr(object, name)`  
-  * getattr(x,'foobar') == x.foobar 
+  * `getattr(x,'foobar') == x.foobar` 
   * when you want to get the attribute, and `callable()` to verify it is a method:
 
 6. `hasattr(object, name)`
