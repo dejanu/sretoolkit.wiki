@@ -13,8 +13,21 @@ which python3
 #/usr/local/bin/python3
 ```
 
+# Quick python interpreter and virtual env setup for machine
 
+```
+# download and update package list
+sudo apt-get update
 
+# install virtual env
+sudo apt-get install virtualenv
+
+# create virtualenv
+virtualenv -p python3 venv
+
+# activate virtualenv
+source venv/bin/activate
+```
 # Package managers
 
 pip vs easy_install
