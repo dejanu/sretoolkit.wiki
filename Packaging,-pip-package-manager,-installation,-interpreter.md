@@ -36,9 +36,13 @@ https://packaging.python.org/discussions/pip-vs-easy-install/
 
 [pip](https://pip.pypa.io/en/stable/user_guide/)
 * Install pip `/usr/bin/easy_install pip`  
-* Configure pip to pull from other mirrors (create `pip.conf` for linux or `pip.ini` for windows):  
+* Configure pip to pull from other mirrors (create `pip.conf` for linux or `C:\Users\<USER>\AppData\Roaming\pip\pip.ini` for windows):  
 `$HOME/.config/pip/pip.conf` (`/etc/pip.conf`), e.g:  
 
+```bash
+# pip install --no-cache-dir
+pip config set global.cache-dir false
+```
 ```bash
 [global]
 
