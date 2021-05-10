@@ -3,4 +3,6 @@
 
 ## Content
 
-# [Python data types](https://github.com/dejanu/ython/wiki/Python:-Data-types,-Memory-Management)
+1. [Python data types](https://github.com/dejanu/ython/wiki/Python:-Data-types,-Memory-Management)
+2. [GIL-processes-and-threads](https://github.com/dejanu/ython/wiki/GIL-processes-and-threads)
+3. [Protocols and OOP](https://github.com/dejanu/ython/wiki/Protocols-and-OOP)
