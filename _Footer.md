@@ -1,1 +1,1 @@
-[python.org](https://docs.python.org/3/)
+[content](https://github.com/dejanu/ython/wiki)
