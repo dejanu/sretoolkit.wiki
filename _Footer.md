@@ -1,1 +1,1 @@
-[GIL processes and threads](https://github.com/dejanu/ython/wiki/GIL-processes-and-threads)
+[Protocols](https://github.com/dejanu/ython/wiki/Protocols)
