@@ -6,7 +6,7 @@
 **Dynamically type** = Types checked on the fly, during execution . 
 
 
-* Python is _strongly_ (will not allow implicit conversions) 
+* Python is also _strongly_ (will not allow implicit conversions) 
 
 **Strongly typed** = For 7 + '7' will return TypeError: unsupported operand type(s) for +: 'int' and 'str'
 **Weak typed** = Weak types automatically try to convert from one type to another, depending on context see JS":
