@@ -71,12 +71,6 @@ from timeit import timeit
 timeit("dict()")
 0.2183645576857991
 ```
-## Memory Management  
-* Every object is handled by the Python Virtual Machine which manages the memory needed and where it shall be placed in the memory layout.  
-* Python has multiple implementation ( CPython, PyPy, IronPython, Stackless, Jython), but CPython is the original Python implementation. It is the implementation you download from Python.org   
-CPython compiles your python code into bytecode (transparently) and interprets that bytecode in an evaluation loop.   
-* Memory management in CPython involves a private heap containing all Python objects and data structures. The management of this private heap is ensured internally by the Python memory manager. The objects are reference-counted: they are de-allocated when the last reference to the object disappear. (CPython also has a garbage collector to break cycles.)  
-
 ## Data types  
 
 * Booleans are either `True` or `False`.
@@ -117,7 +111,7 @@ Where the **id()** returns the "identity" of an object in CPython implementation
    *Mutable objects = set{a,v,b}; list[1,2,4]; dict{1:'a',2:'b'}      
    !!Set created with 'set' is mutable while the one created with `frozen-set` is immutable.    
 
-## Accessor and mutator .   
+## Accessor and mutator    
 
 * A method defined within a class can be either a **mutator** (function that modifies the value of an internal data variable in some way) or an **accessor** (function that returns a copy/computed value of an internal variable )
 * Example of mutator method are `extend()` or `append()` for list objects: 
@@ -145,6 +139,11 @@ Most mutator methods will return None for python built-ins. Some exceptions are 
 * Opening a non existing file will raise IOError exception.   
 * Importing a module that does not exist will raise an ImportError exception
 
+## Memory Management  
+* Every object is handled by the Python Virtual Machine which manages the memory needed and where it shall be placed in the memory layout.  
+* Python has multiple implementation ( CPython, PyPy, IronPython, Stackless, Jython), but CPython is the original Python implementation. It is the implementation you download from Python.org   
+CPython compiles your python code into bytecode (transparently) and interprets that bytecode in an evaluation loop.   
+* Memory management in CPython involves a private heap containing all Python objects and data structures. The management of this private heap is ensured internally by the Python memory manager. The objects are reference-counted: they are de-allocated when the last reference to the object disappear. (CPython also has a garbage collector to break cycles.)  
 
 
 
