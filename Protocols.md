@@ -4,8 +4,9 @@ object which has (among other things) an attribute called path. Everything is an
 _assigned to a variable or passed as an argument to a function_"    
 
   
-Java support function _overloading_ (one class can have multiple methods with the same name but a different number of arguments or arguments of different types). Python supports neither of these; it has no form of function overloading whatsoever.  
-Methods are defined solely by their name, and there can be only one method per class with a given name. So if a descendant class has an __init__ method, it always overrides the ancestor __init__ method, even if the descendant defines it with a different argument list. And the same rule applies to any other method.  
+Java support function _overloading_ (one class can have multiple methods with the same name but a different number of arguments or arguments of different types). 
+Python supports neither of these, it has no form of function overloading whatsoever.  Methods are defined solely by their name, and there can be only one method per class with a given name. 
+So if a descendant class has an `__init__` method, it always overrides the ancestor `__init__` method, even if the descendant defines it with a different argument list. And the same rule applies to any other method.  
   
 **"Derived classes may override methods
 of their base classes. Because methods have no special privileges when calling other methods of the same object, a
@@ -68,13 +69,32 @@ double(increment,5) #returns 12
 
 
 
-
- 
-
-
 # Staticmethod vs Classmethod:  
 
- A method is a function that is stored as a class attribute, more exactly is a function object created by def statement.  
+A method is a function that is stored as a class attribute, more exactly is a function object created by `def` statement.  
+
+`@staticmethod` is a way of putting a function into a class (because it logically belongs there and is not bound to a instance), while indicating that it does not require access to the class
+
+`@classmethod` decorator can be called with with an instance of a class or directly by the class itself as its first argument.
+
+
+```python
+class MyClass:
+
+	@staticmethod
+	def the_static_method(x):
+		return x+1
+	@classmethod
+	def the_class_method(cls, name):
+		if isinstance(name,str):
+			return name.upper()
+
+# will return 6
+MyClass.the_static_method(5)
+
+# will return "TEST"
+MyClass.the_class_method("test")
+```
 
 # Inheritance:  
 
