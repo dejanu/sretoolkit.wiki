@@ -1,1 +1,1 @@
-[Protocols](https://github.com/dejanu/ython/wiki/Protocols)
+[python.org](https://docs.python.org/3/)
