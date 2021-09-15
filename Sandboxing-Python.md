@@ -46,15 +46,16 @@
  
 
 5. **virtualenvwrapper**
-    * installation: `pip-install --no-deps virtualenvwrapper` skip dependencies for MAC issue   
+    * installation: `pip install --no-deps virtualenvwrapper` skip dependencies for MAC issue   
     * Virtualenvwrapper is just a wrapper around virtualenv. You need to execute the `source /usr/local/bin/virtualenvwrapper.sh` or `Python\Python36-32\Scripts\virtualenvwrapper.bat` script every time when you need to use it, so you need to put it into your `~/.bashrc` file or add it to %path% aka `setx path "%path%;c:\dir1\dir2"`:   
     * virtualenvwrapper will create `/usr/local/bin/virtualenvwrapper.sh`, add it to your `~/.bashrc` file:   
 `echo "source /usr/local/bin/virtualenvwrapper.sh" >> ~/.bashrc` 
     * prerequisites, create dir in which **all virtual environments** will be installed `~/envs`
-      ```bash
+```bash
         export WORKON_HOME=~/envs && \
         mkdir $WORKON_HOME && \
-        source /usr/local/bin/virtualenvwrapper.sh && \```
+        source /usr/local/bin/virtualenvwrapper.sh && \
+```
     * create virtualenv:  
 `mkvirtualenv --python=python3.5 VENV_NAME`   
 `(VENV_NAME)$ pip install -U django==1.11 ##install pkg in VENV`  
