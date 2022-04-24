@@ -2,7 +2,7 @@
 # Installation for Linux distribution
 
 ```bash
-wget https://www.python.org/ftp/python/3.7.4/Python-3.7.4.tar.xz
+wget https://www.python.org/ftp/python/3.7.4/Python-3.7.4.tar.gz
 tar -xvf Python-3.7.4.tar.xz
 cd Python-3.7.4/
 ./configure
