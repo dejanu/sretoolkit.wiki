@@ -60,10 +60,13 @@ sorted([15, 3, 11, 7], key = func)
 * For loop takes longer OUTSIDE of function
 
 ```python
+
 for i in range (1000):
     print(i)
 ```
-```pyton 
+
+```python
+
 def run_loop():
     for i in range(1000):
         print(i)
@@ -73,6 +76,6 @@ dis it and see that run_loop function uses LOAD_FAST instruction
 * for ... else
 
    - the construct for--else was devised by Donald Knuth as a replacement for certain GOTO use cases 
-   - " it is executed when the loop terminates through exhaustion of the list (with for) or when the condition becomes false (with while), but not when the loop is terminated by a break statement."
+   - "it is executed when the loop terminates through exhaustion of the list (with for) or when the condition becomes false (with while), but not when the loop is terminated by a break statement."
 
 
