@@ -107,15 +107,15 @@ x==s #FALSE
 **Mutable** = Mutable objects can change their value but keep their id().   
 Where the **id()** returns the "identity" of an object in CPython implementation detail: This is the **address of the object in memory**.  
    
-   *Imutable objects = numbers -int, float; tuples(); string" "   
+   * Imutable objects = numbers -int, float; tuples(); string" "   
    `TypeError: 'tuple'/'string' object does not support item assignment`  
   
-   *Mutable objects = set{a,v,b}; list[1,2,4]; dict{1:'a',2:'b'}      
+   * Mutable objects = set{a,v,b}; list[1,2,4]; dict{1:'a',2:'b'}      
    !!Set created with 'set' is mutable while the one created with `frozen-set` is immutable.    
 
 ## Accessor and mutator    
 
-* A method defined within a class can be either a **mutator** (function that modifies the value of an internal data variable in some way) or an **accessor** (function that returns a copy/computed value of an internal variable )
+* A method defined within a class can be either a **mutator** (a function that modifies the value of an internal data variable in some way) or an **accessor** (a function that returns a copy/computed value of an internal variable )
 * Example of mutator method are `extend()` or `append()` for list objects: 
  
 `append` mutates the list in place and Returns `None`
@@ -125,7 +125,7 @@ a = [1]
 a = a.append(23)
 type(a) # NoneType
 ``` 
-Most mutator methods will return None for python built-ins. Some exceptions are things like `pop` which return the item popped . 
+Most mutator methods will return None for python built-ins. Some exceptions are things like `pop` which returns the item popped. 
 
 
 * Assignment statements in Python do not copy objects, they create bindings between a target and an object
@@ -137,16 +137,30 @@ Most mutator methods will return None for python built-ins. Some exceptions are 
 * Searching a list for a non−existent value will raise a ValueError exception.   
 * Calling a non−existent method will raise an AttributeError exception.  
 * Referencing a non−existent variable will raise a NameError exception.  
-* Mixing datatypes without coercion will raise a TypeError exception.  
-* Opening a non existing file will raise IOError exception.   
+* Mixing data types without coercion will raise a TypeError exception.  
+* Opening a non-existing file will raise IOError exception.   
 * Importing a module that does not exist will raise an ImportError exception
 
-## Memory Management  
-* Every object is handled by the Python Virtual Machine which manages the memory needed and where it shall be placed in the memory layout.  
-* Python has multiple implementation ( CPython, PyPy, IronPython, Stackless, Jython), but CPython is the original Python implementation. It is the implementation you download from Python.org   
-CPython compiles your python code into bytecode (transparently) and interprets that bytecode in an evaluation loop.   
-* Memory management in CPython involves a private heap containing all Python objects and data structures. The management of this private heap is ensured internally by the Python memory manager. The objects are reference-counted: they are de-allocated when the last reference to the object disappear. (CPython also has a garbage collector to break cycles.)  
+## Memory Management 
 
+* Every object is handled by the Python Virtual Machine which manages the memory needed and where it shall be placed in the memory layout.  
+* Python has multiple implementations ( CPython, PyPy, IronPython, Stackless, Jython), but CPython is the original Python implementation. It is the implementation you download from Python.org   
+CPython compiles your python code into bytecode (transparently) and interprets that bytecode in an evaluation loop.   
+* Memory management in CPython involves a private heap containing all Python objects and data structures. The management of this private heap is ensured internally by the Python memory manager. The objects are reference-counted: they are de-allocated when the last reference to the object disappears. (CPython also has a garbage collector to break cycles.)  
+* The Garbage Collection is done using **Reference Counting** vs. Java which uses **Mark-and-Sweep**
+```python
+x=10
+y=12
+z=10
+
+id(x)==id(z) #True
+
+import sys
+sys.getrefcount(x)
+
+# count reference: generally higher than u may expect
+sys.getrefcount(x)==sys.getrefcount(z) # True
+```
 
 
 
