@@ -66,16 +66,13 @@ def double(func_obj,arg):
 double(increment,5) #returns 12
 ```
 
-
-
-
 # Staticmethod vs Classmethod:  
 
 A method is a function that is stored as a class attribute, more exactly is a function object created by `def` statement.  
 
-`@staticmethod` is a way of putting a function into a class (because it logically belongs there and is not bound to a instance), while indicating that it does not require access to the class
+`@staticmethod` is a way of putting a function into a class (because it logically belongs there and is not bound to an instance), while indicating that it does not require access to the class
 
-`@classmethod` decorator can be called with with an instance of a class or directly by the class itself as its first argument.
+`@classmethod` decorator can be called with an instance of a class or directly by the class itself as its first argument.
 
 
 ```python
@@ -201,13 +198,25 @@ Every object has [datamodel](https://docs.python.org/3/reference/datamodel.html)
 ### Python Scope LEGB and closures:
 
 * Local: within a function  
-* Enclosing Function locals: within local scope of all enclosing functions (e.g nested function)    
+* Enclosing Function locals: within the local scope of all enclosing functions (e.g nested function)    
 * Global: top level of a module file, or declared in a global in a def  
-* Built-in: e.g open, range, len . You can view the global namespace using `globals()` function 
+* Built-in: e.g `open`, `range`, `len`. You can view the global namespace using `globals()` function
 
+```python
+class Outer:
+	x=6
+	class Inner:
+		x=5
+	def f(self):
+		x=7
+		return self.Inner()
+
+# what is the output of? => it will be 7 
+Outer().f().x
+```
 ### Closure 
 
-**Closure** is a function object (stateful functions in Java)  that remembers values in enclosing scope even if they are not present in memory, AKA extend the scope of the inner function (e.g bellow extend the scope of _inner_ function. 
+**Closure** is a function object (stateful functions in Java)  that remembers values in enclosing scope even if they are not present in memory, AKA extending the scope of the inner function (e.g bellow extend the scope of _inner_ function. 
  
 ```
 def outer():
