@@ -17,7 +17,7 @@ a = []
 b = a
 sys.getrefcount(a) # will return 3
 
-## The count returned is generally one higher than you might expect, because it includes the (temporary) reference as an argument to  getrefcount().
+## The count returned is generally one higher than you might expect because it includes the (temporary) reference as an argument to getrefcount().
 ```
 - In order to protect the reference count variable from RACE CONDITION, locks have been added to all data structures that are shared across threads so that they are not modified inconsistently.
 
@@ -27,7 +27,7 @@ sys.getrefcount(a) # will return 3
 
 * Threading:
   * A new thread is spawned within the existing process 
-  * Starting a threat is faster than starting a process (threads are light-weight processes)
+  * Starting a thread is faster than starting a process (threads are light-weight processes)
   * Memory is shared between all threads of the same process
   * Mutexes are often necessary to control access to data
   * One GIL for all threads  
@@ -44,8 +44,8 @@ sys.getrefcount(a) # will return 3
 
 * Create threads*:
 * Without creating a class
-* By extending Thread class (standard method, we can override only run and __init__ methods)
-* Without extending Thread class
+* By extending the Thread class (standard method, we can override only run and __init__ methods)
+* Without extending the Thread class
 
 
 ### Words to live by:
