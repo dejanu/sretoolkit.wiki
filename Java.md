@@ -1,12 +1,14 @@
 ## JDK vs JRE vs JVM
 
-Java Development Kit (tool necessary to compile and package Java programs) - includes  JRE 
-Java Runtime Environment (runtime in which java bytecode is executed)   
-Java Virtual Machine (abstract machine which provides the run-time environment, searches the **main** entry-point)   
+To build and run Java applications, a Java Compiler, Java Runtime Libraries, and a Virtual Machine are required
+* Java Development Kit (tool necessary to compile and package Java programs) - includes  JRE 
+* Java Runtime Environment (runtime in which java bytecode is executed)   
+* Java Virtual Machine (an abstract machine that provides the run-time environment, and searches the **main** entry-point)   
 
 call by value =  a copy of actual arguments is passed to formal arguments of the called function
 call by reference = the location (address) of actual arguments is passed to formal arguments of the called function  
 In java **call by value** is always used.
+
 ```java
 public class Example {
     int data = 50;
@@ -75,7 +77,7 @@ public abstract class GraphicObject {
 - the subclass which inherits the abstract class must provide implementations for all the abstract methods from the parent class, if not then the subclass must also be declared abstract
 
 ### Interface 
-- class like , which only contains the **methods signature** without any implementation
+- class-like, which only contains the **methods signature** without any implementation
 
 
 ```java
@@ -132,4 +134,11 @@ class Bike **implements** MyBicycle {
 
 ![Overriding vs OverLoad](https://www.programcreek.com/wp-content/uploads/2009/02/overloading-vs-overriding.png)   
 
-In java all non-static methods are by default **virtual**. The virtual behavior is used in C# to redefine virtual method in derived classes
+In Java all non-static methods are by default **virtual**. The virtual behavior is used in C# to redefine virtual method in derived classes
+
+
+***
+
+### Links:
+
+* https://whichjdk.com/
