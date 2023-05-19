@@ -1,13 +1,15 @@
-## JDK vs JRE vs JVM
+### JDK vs JRE vs JVM
 
 To build and run Java applications, a Java Compiler, Java Runtime Libraries, and a Virtual Machine are required
 * Java Development Kit (tool necessary to compile and package Java programs) - includes  JRE 
 * Java Runtime Environment (runtime in which java bytecode is executed)   
 * Java Virtual Machine (an abstract machine that provides the run-time environment, and searches the **main** entry-point)   
 
+
+* In java **call by value** is always used.
 call by value =  a copy of actual arguments is passed to formal arguments of the called function
 call by reference = the location (address) of actual arguments is passed to formal arguments of the called function  
-In java **call by value** is always used.
+
 
 ```java
 public class Example {
@@ -39,7 +41,7 @@ PROTECTED| +             | +             |+          |
 
 ## Getters and Setters   
 
-- methods for retrieving and updating value of variable   
+- methods for retrieving and updating the value of a variable   
 
 ```java
 public class SimpleGetterAndSetter {
@@ -63,7 +65,7 @@ int num = obj.getNumber(); //getter
 
 ```
 ### Abstract class
-- if a class contains abstract method then the class itself must be declared abstract
+- if a class contains an abstract method then the class itself must be declared abstract
 
 ```java
 public abstract class GraphicObject {
