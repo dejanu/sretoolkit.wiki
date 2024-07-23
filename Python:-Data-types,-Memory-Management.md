@@ -88,7 +88,6 @@ timeit("dict()")
   
 Such an object cannot be altered. A new object has to be created if a different value has to be stored. They play an important role in places where a constant hash value is needed, for example as a key in a dictionary.  
 
-IMMUTABLE DOES NOT SUPPORT ITEM ASSIGNMENT
 
 You can't add elements to a tuple. Tuples have no append or extend method.  
 You can't remove elements from a tuple. Tuples have no remove or pop method.   
@@ -110,7 +109,11 @@ x==s #FALSE
 Where the **id()** returns the "identity" of an object in CPython implementation detail: This is the **address of the object in memory**.  
    
    * Imutable objects = numbers -int, float; tuples(); string" "   
-   `TypeError: 'tuple'/'string' object does not support item assignment`  
+   IMMUTABLE DOES NOT SUPPORT ITEM ASSIGNMENT i.e. 
+```python
+s="test"
+s[0]=a # result to TypeError: 'tuple'/'string' object does not support item assignment  
+```
   
    * Mutable objects = set{a,v,b}; list[1,2,4]; dict{1:'a',2:'b'}      
    !!Set created with 'set' is mutable while the one created with `frozen-set` is immutable.    
