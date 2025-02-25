@@ -12,4 +12,9 @@ _"Most folks prefer `len(s)` to `s.__len__()`, prefer `next(it)` to `it.next()`,
 ## Links
 
 * Bonus: Google [curricula](https://developers.google.com/edu/python)
+* Python [structure of a program](https://docs.python.org/3/reference/executionmodel.html)
+* Python [Gotchas](https://docs.python-guide.org/writing/gotchas/)
 * Python interpreter [101](https://docs.python.org/3/tutorial/interpreter.html)
+* Glossary [imutable](https://docs.python.org/3/glossary.html#term-immutable)
+* Python [interpreter in python](https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html)
+* Inspect live objects i.e. inspect [interpreter stack](https://docs.python.org/3/library/inspect.html)
