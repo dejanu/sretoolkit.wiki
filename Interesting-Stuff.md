@@ -71,4 +71,16 @@ dis it and see that run_loop function uses LOAD_FAST instruction
    - the construct for--else was devised by Donald Knuth as a replacement for certain GOTO use cases 
    - "it is executed when the loop terminates through exhaustion of the list (with for) or when the condition becomes false (with while), but not when the loop is terminated by a break statement."
 
+```bash
+for n in [1,2,3]:
+    if n == 1:
+        print("found")
+else:
+    print("Not found")
+
+# will print
+# found
+# Not found
+```
+
 
